@@ -1,0 +1,1 @@
+So that's the secret. A perceptron is a linear model wearing a switch. Regression fits a line through the data. The perceptron splits the data with one. Underneath, both are just a weighted sum. w dot x plus b. That little dot product is the atom of machine learning. Stack millions of them, and you get deep learning.

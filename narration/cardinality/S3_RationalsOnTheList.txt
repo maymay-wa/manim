@@ -1,0 +1,13 @@
+Now the rationals. Every fraction. This feels hopeless.
+
+Between any two fractions there's another. Infinitely many crammed into every gap. How could a single list ever catch them all?
+
+Start with just the positive ones, and don't put them on a line at all. Flow that dense cloud into a grid. Numerators across, denominators down. Every positive fraction sits at one crossing.
+
+Now sweep through it on diagonals. One corner, then the next anti-diagonal, then the next.
+
+Skip the repeats, and every fraction drops onto the list in order.
+
+Mirror the list for the negatives and slip zero in front. Same zig-zag trick as the integers. And every rational, positive and negative, is on the list. Dense, unstoppable... and still countable.
+
+At this point you'd bet everything is countable. Let's test the one set left.

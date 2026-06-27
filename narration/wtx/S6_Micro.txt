@@ -1,0 +1,1 @@
+Zoom into just one of those green cells. Where did it come from? One row of weights, times the one column of features beneath it. Same elementary move: multiply the pairs, add them up. That's the entire cell.

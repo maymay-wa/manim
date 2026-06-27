@@ -1,0 +1,1 @@
+Here's the trick. Picture the disc as a stack of very thin rings, one inside the next, like tree rings. Pick one ring, partway out, at radius x. How long is that ring? It's a circle of radius x, so its length all the way around is two pi x.

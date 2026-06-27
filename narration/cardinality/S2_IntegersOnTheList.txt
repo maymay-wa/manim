@@ -1,0 +1,11 @@
+First challenger: the integers. Same counting numbers, plus zero, plus all the negatives.
+
+Surely there are more integers than naturals. Almost twice as many. So they can't possibly fit on the list... right?
+
+Watch. Don't go left to right. Zig-zag. Zero first, then plus one, minus one, plus two, minus two.
+
+Every integer gets a turn, and each one lands in a row.
+
+Pick any integer you like. Minus a thousand. And I can tell you its row number. None get skipped, none get stuck.
+
+So the integers are countable. Twice infinity is just... the same infinity.

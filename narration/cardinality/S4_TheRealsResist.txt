@@ -1,0 +1,9 @@
+The real numbers. Every infinite decimal. We'll be generous and only look between zero and one.
+
+I'm going to grant you the impossible. Suppose you already have a complete list. Every real between zero and one, in its own row.
+
+Row one is some decimal, row two another, and so on, forever. By assumption, nothing is missing.
+
+If that's true, this list has the reals beaten just like the others. So let's check it. Carefully.
+
+All I need is to find one real number your list forgot.

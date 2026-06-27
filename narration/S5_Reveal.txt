@@ -1,0 +1,1 @@
+And the area of any triangle is one half base times height. Plug in: base is two pi r, height is r. The one half and the two cancel, and you're left with pi r squared.

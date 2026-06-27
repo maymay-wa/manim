@@ -1,0 +1,1 @@
+Now do something reckless. Set a equal to i. What could that even mean? Here's the only fact you need. Multiplying by i is a quarter turn. One i, rotate ninety degrees. Do it twice, i squared, and you've turned halfway around. That's negative one. i isn't a point on the line. i is a rotation.

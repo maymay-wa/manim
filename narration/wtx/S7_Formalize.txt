@@ -1,0 +1,1 @@
+So that scary-looking line of notation is just the price-per-feature sum, plus the base price, you did by hand at the start. Every prediction is a weighted vote of the features, and a dot product just tallies the votes in one stroke. Same simple math. Just written so a computer can do a whole city at once.

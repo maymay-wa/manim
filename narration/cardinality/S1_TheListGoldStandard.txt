@@ -1,0 +1,11 @@
+Which of these two groups is bigger?
+
+You don't have to count them. Just pair them up. And if nothing's left over, they're the same size.
+
+That's the whole idea. Forget counting. Two sets are the same size when you can match them perfectly, one to one.
+
+Here's the ruler we'll measure everything against: the counting numbers, on an endless numbered list.
+
+If a set fits on this list, every member in its own row, nothing skipped, we call it countable.
+
+Easy enough for things that obviously line up. The real question is what doesn't fit. Let's try to break it.

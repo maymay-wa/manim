@@ -1,0 +1,9 @@
+And it never matters how you build the list. The diagonal trick defeats any of them.
+
+So the reals can't be put on the list at all. They're uncountable. A strictly bigger infinity.
+
+We can finally name them. The countable infinity of the naturals, the integers, and the rationals, written aleph-naught. And the larger one of the reals.
+
+And the diagonal keeps giving. For any set, its set of subsets is strictly bigger, proved by diagonalizing again. So the sizes never stop. Aleph-naught, then the reals, then its power set, on and on. There is no biggest infinity.
+
+Counting was never about how many. It was about whether you can pair them up. And some infinities simply refuse.

@@ -1,0 +1,1 @@
+What does that line do? Put your inputs on a plane. The equation w dot x plus b equals zero carves it in two. On one side z is positive, and the neuron fires. On the other it's negative, and there's silence. That dividing line is the decision boundary. Training a perceptron just tilts and shifts this line until it separates the two classes. Learning is finding the right line.

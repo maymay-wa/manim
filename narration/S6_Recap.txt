@@ -1,0 +1,1 @@
+So the pi comes from the ring lengths: every circumference carries a two pi. And the square? One r is the radius, the other is the height of the stack. That's your area of a circle.

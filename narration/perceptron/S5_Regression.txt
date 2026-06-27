@@ -1,0 +1,1 @@
+Now forget neurons. Here's linear regression, the first thing you meet in statistics. Scattered points, and you draw the line that fits them best. The smallest total squared distance, vertically, to the points. You're tuning a slope and an intercept. y equals w x plus b. Same two knobs. Same equation.

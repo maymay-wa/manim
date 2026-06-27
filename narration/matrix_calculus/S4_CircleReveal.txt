@@ -1,0 +1,1 @@
+So follow the instruction. x prime equals i x. You start at one, out to the right. Your velocity is i times one. Rotate it. Straight up. Take a step, and your velocity turns with you, always ninety degrees from where you point. Velocity forever perpendicular to position. That is a circle. e to the i t doesn't blow up. It goes around. Same calculus, but the rate is a rotation.

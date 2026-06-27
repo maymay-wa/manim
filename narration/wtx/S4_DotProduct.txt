@@ -1,0 +1,1 @@
+Now slide them together. Multiply each matching pair, and add the products up. Out falls a single number, the same estimate as before. That's the dot product: line up two columns, multiply matching slots, sum. One number out.

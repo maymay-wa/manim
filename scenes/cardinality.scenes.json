@@ -1,0 +1,12 @@
+{
+  "slug": "cardinality",
+  "scenes": [
+    "S1_TheListGoldStandard",
+    "S2_IntegersOnTheList",
+    "S3_RationalsOnTheList",
+    "S4_TheRealsResist",
+    "S5_TheDiagonal",
+    "S6_NoBiggestList"
+  ],
+  "rationale": "Six scenes (~4.5 min) because this idea has an irreducible shape: a single redefinition of 'size' (pairing, not counting) that must then be tested against four sets, and the punchline only works if the first three tests have made countability feel inevitable. S1 installs the one anchor — the infinite numbered list — and the definition of countable. S2 (integers) and S3 (rationals) are not padding: they are the two intuition-breakers ('twice as many', 'infinitely dense') whose job is to manufacture the false certainty that EVERYTHING is countable, so collapsing them into one scene would weaken the very setup the climax depends on; rationals get the most time because the grid/diagonal enumeration is the richest. The reals are deliberately split into S4 (grant a complete list — the setup) and S5 (the diagonal — the aha) because the contradiction needs the assumption fully built and breathing before it is broken; fusing them would rush the single moment the whole video exists for. S6 names the result (ℵ₀ < |ℝ|) and generalizes honestly to the power-set tower — stating, not re-proving, |S| < |𝒫(S)| and 'no biggest infinity' (deliberately CH-free: no 𝔠, no asserted next size). Going shorter rushes the aha; fully re-proving Cantor's theorem in S6 would dilute the one clean diagonal the video is about, so we only state its tower."
+}

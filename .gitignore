@@ -1,0 +1,47 @@
+# Python environments
+/.venv/
+/venv/
+/.venv*/
+/venv*/
+**/.venv/
+**/venv/
+**/.venv*/
+**/venv*/
+
+# Python caches and tool outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Manim / LaTeX / rendering artifacts
+media/
+videos/
+build/
+dist/
+
+# Audio/video/media outputs
+*.wav
+*.mp4
+*.m4a
+*.mp3
+*.webm
+*.avi
+*.mov
+*.ogg
+
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Editor and OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp

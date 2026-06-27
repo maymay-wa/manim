@@ -1,0 +1,1 @@
+Here's the twist. That quarter turn. Write it as a matrix. i sends one zero to zero one, and zero one to negative one zero. It rotates the basis vectors, exactly what i does. That's this two by two. Zero, negative one, one, zero. Every complex number is secretly a matrix. Which means e to the i t was a matrix exponential. You have been doing calculus on matrices this whole time.

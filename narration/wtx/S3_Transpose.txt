@@ -1,0 +1,1 @@
+To multiply them, though, we need them to overlap. So we tip the weight column onto its side. That little T, w transpose, is exactly that move: a column flipped into a row. Now the gold row sits right above the teal column, every weight paired with its feature.

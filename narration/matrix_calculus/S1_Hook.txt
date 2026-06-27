@@ -1,0 +1,1 @@
+You trust calculus on a curve. Show you a graph, and you can point to its slope. How fast it's climbing, which way it's headed. That's velocity. But say, the derivative of a matrix, and the picture goes blank. By the end of this, it'll be the same picture. And the bridge between them is a single number. i.

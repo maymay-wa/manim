@@ -1,0 +1,1 @@
+Now take the lid off. Replace i with any matrix A. The meaning doesn't change. At every point, your velocity is A times your position. A whole field of arrows. e to the A t is that field, followed forever, and its derivative is A times e to the A t. The exact same rule. i was only the special case where the field is pure rotation. Other matrices spiral, stretch, or shear.

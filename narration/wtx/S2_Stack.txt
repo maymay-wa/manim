@@ -1,0 +1,1 @@
+Nothing fancy there. But let's tidy it up. Pull the prices into one column, and the house's facts into a matching column right beside it. Same numbers as before, just lined up. Top pairs with top, middle with middle.

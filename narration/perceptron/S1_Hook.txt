@@ -1,0 +1,1 @@
+This is a perceptron. The original artificial neuron, the seed of every neural network. Inputs come in, something fires out, and it looks like a little piece of a brain. But strip away the biology, and inside is something you already know from a stats class. A straight line. Let's open it up.

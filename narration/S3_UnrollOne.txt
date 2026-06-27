@@ -1,0 +1,1 @@
+Now watch what happens if we cut that ring and straighten it out. It unrolls into a straight strip, and its length is exactly that circumference, two pi x. A ring near the center is short. A ring near the rim is long, almost two pi r.

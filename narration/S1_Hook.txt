@@ -1,0 +1,1 @@
+You've memorized it for years: area of a circle is pi r squared. But why? Where does that pi come from, and why the square? Let's build that formula from a picture, no memorizing.

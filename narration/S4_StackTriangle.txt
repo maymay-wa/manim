@@ -1,0 +1,1 @@
+So unroll every ring, narrowest at the top, widest at the bottom, and stack them up. Look at the shape they make. The right edge slopes in a straight line. It's a triangle. The bottom strip is the longest ring, so the base is two pi r. And the height is how far we went from center to rim, the radius, r.

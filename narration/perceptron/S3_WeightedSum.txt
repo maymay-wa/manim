@@ -1,0 +1,1 @@
+Look at that total. z equals w one x one, plus w two x two, plus b. A weighted sum. A dot product of weights and inputs. And that expression is linear. No squares, no curves. It's the exact shape of a line. Slope times input, plus intercept.

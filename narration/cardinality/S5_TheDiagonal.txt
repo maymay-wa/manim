@@ -1,0 +1,17 @@
+Walk down the diagonal. Take the first digit of row one, the second digit of row two, the third of row three.
+
+These digits spell out one particular number. The diagonal of your list.
+
+Now change every one by a single fixed rule. If the diagonal digit is a five, write a four. Otherwise, write a five. That's the whole rule. So our new number ends up built from nothing but fours and fives.
+
+Call this new number d. Ask: is d anywhere on the list? Could it be row one?
+
+No. We built d to differ from row one in the first digit. Row two? It differs in the second. Row n? The n-th.
+
+d disagrees with every row in at least one place. It matches nothing on the list.
+
+One honest catch, and it's exactly why we used only fours and fives. Some decimals have a secret twin. Point four nine nine nine, forever, is the same number as point five zero zero zero. If d differed from a row only by that kind of twin, it could secretly be that row.
+
+But twins only happen with trailing nines or zeros. Our d is all fours and fives. No nine, no zero anywhere. So it has just one form, and a difference in any digit is a genuine difference. No escape.
+
+So d is a perfectly ordinary decimal between zero and one. It should have been there. Your complete list wasn't complete.
